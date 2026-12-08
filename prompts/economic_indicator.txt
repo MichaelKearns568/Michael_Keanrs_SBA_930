@@ -1,0 +1,12 @@
+Task:
+Analyze the supplied monthly Consumer Price Index (CPIAUCSL) history up to the cutoff date and project the index level at the target date, along with implied period/multi-month percentage change from the last observed cutoff value.
+
+Rules & Evidence:
+- Rely strictly on the provided historical observations and cutoff/target metadata; do not claim access to unseen or post-cutoff data, and do not browse or invent missing rows.
+- Clearly distinguish empirical calculations from assumptions, and note that CPIAUCSL is a price index level rather than the inflation rate itself.
+- Briefly note how macro/monetary-policy sensitivity and data-revision/vintage uncertainty affect reliability.
+
+Output format:
+- Point forecast for the target date (numeric value in the stated units)
+- Implied percentage change from the last cutoff observation
+- Brief evidence-grounded rationale and key uncertainty/risk note

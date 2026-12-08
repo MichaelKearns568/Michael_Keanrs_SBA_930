@@ -1,0 +1,1 @@
+TODO: Write your own monetary_policy prompt. Specify the task, inputs, assumptions, desired response format and constraints.

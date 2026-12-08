@@ -1,0 +1,12 @@
+Task:
+Analyze the supplied monthly WTI crude oil spot price (MCOILWTICO) history up to the cutoff date and project the price level at the target date, along with implied percentage change from the last observed cutoff value.
+
+Rules & Evidence:
+- Rely strictly on the provided historical observations and cutoff/target metadata; do not claim access to unseen or post-cutoff data, and do not invent observations.
+- Clearly separate observed price trend evidence from assumptions.
+- Highlight key market, commodity, and macro/liquidity risks, and explicitly note what information is missing (such as supply shocks, inventory/balance-sheet data, or credit/liquidity context).
+
+Output format:
+- Point forecast for the target date (numeric value in the stated units)
+- Implied percentage change from the last cutoff observation
+- Concise evidence-grounded rationale, risk notes, and missing-information disclosure
